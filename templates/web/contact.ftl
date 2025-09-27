@@ -190,72 +190,60 @@
                         <div class="swiper-slide">
                             <div class="project-item">
                                 <div class="project-thumb">
-                                    <a href="/projectdetail1"><img src="/static-assets/images/skycare.jpg" alt="img"></a>
+                                    <a href="/about"><img src="/static-assets/images/skycare.jpg" alt="img"></a>
                                 </div>
                                 <div class="project-content">
-                                    <h4><a href="/projectdetail1">Tech App</a></h4>
-                                    <h3><a href="/projectdetail1">VietJet SkyCare</a></h3>
-                                    <a href="/projectdetail1" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
+                                    <h4><a href="/about">Tech App</a></h4>
+                                    <h3><a href="/about">VietJet SkyCare</a></h3>
+                                    <a href="/about" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
                                 </div>
                             </div>
                         </div>
                         <div class="swiper-slide">
                             <div class="project-item">
                                 <div class="project-thumb">
-                                    <a href="/projectdetail2"><img src="/static-assets/images/paylater.jpg" alt="img"></a>
+                                    <a href="/search"><img src="/static-assets/images/paylater.jpg" alt="img"></a>
                                 </div>
                                 <div class="project-content">
-                                    <h4><a href="/projectdetail2">Tech App</a></h4>
-                                    <h3><a href="/projectdetail2">Pay Later</a></h3>
-                                    <a href="/projectdetail2" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
+                                    <h4><a href="/search">Tech App</a></h4>
+                                    <h3><a href="/search">Pay Later</a></h3>
+                                    <a href="/search" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
                                 </div>
                             </div>
                         </div>
                         <div class="swiper-slide">
                             <div class="project-item">
                                 <div class="project-thumb">
-                                    <a href="/projectdetail3"><img src="/static-assets/images/naric1.jpg" alt="img"></a>
+                                    <a href="/contact"><img src="/static-assets/images/naric1.jpg" alt="img"></a>
                                 </div>
                                 <div class="project-content">
-<h4><a href="/projectdetail3">Tech App</a></h4>
-                                    <h3><a href="/projectdetail3">Diploma Authentication and Recognition System</a></h3>
-                                    <a href="/projectdetail3" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
+<h4><a href="/contact">Tech App</a></h4>
+                                    <h3><a href="/contact">Diploma Authentication and Recognition System</a></h3>
+                                    <a href="/contact" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
                                 </div>
                             </div>
                         </div>
                         <div class="swiper-slide">
                             <div class="project-item">
                                 <div class="project-thumb">
-                                    <a href="/projectdetail4"><img src="/static-assets/images/mavin1.jpg" alt="img"></a>
+                                    <a href="/post"><img src="/static-assets/images/mavin1.jpg" alt="img"></a>
                                 </div>
                                 <div class="project-content">
-                                    <h4><a href="/projectdetail4">Tech App</a></h4>
-                                    <h3><a href="/projectdetail4">Porker & Sow Management</a></h3>
-                                    <a href="/projectdetail4" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
+                                    <h4><a href="/post">Tech App</a></h4>
+                                    <h3><a href="/post">Porker & Sow Management</a></h3>
+                                    <a href="/post" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
                                 </div>
                             </div>
                         </div>
                         <div class="swiper-slide">
                             <div class="project-item">
                                 <div class="project-thumb">
-                                    <a href="/projectdetail5"><img src="/static-assets/images/viettelinsurance.jpg" alt="img"></a>
+                                    <a href="/category"><img src="/static-assets/images/g-monitor.jpg" alt="img"></a>
                                 </div>
                                 <div class="project-content">
-                                    <h4><a href="/projectdetail5">Tech App</a></h4>
-                                    <h3><a href="/projectdetail5">Insurance Platform</a></h3>
-                                    <a href="/projectdetail5" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="project-item">
-                                <div class="project-thumb">
-                                    <a href="/projectdetail6"><img src="/static-assets/images/g-monitor.jpg" alt="img"></a>
-                                </div>
-                                <div class="project-content">
-                                    <h4><a href="/projectdetail6">Tech App</a></h4>
-                                    <h3><a href="/projectdetail6">G - Monitor</a></h3>
-                                    <a href="/projectdetail6" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
+                                    <h4><a href="/category">Tech App</a></h4>
+                                    <h3><a href="/category">G - Monitor</a></h3>
+                                    <a href="/category" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
                                 </div>
                             </div>
                         </div>
