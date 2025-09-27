@@ -219,12 +219,12 @@
                         <div class="swiper-slide">
                             <div class="project-item">
                                 <div class="project-thumb">
-                                    <a href="/projectdetail3"><img src="/static-assets/images/naric1.jpg" alt="img"></a>
+                                    <a href="/contact"><img src="/static-assets/images/naric1.jpg" alt="img"></a>
                                 </div>
                                 <div class="project-content">
-<h4><a href="/projectdetail3">Tech App</a></h4>
-                                    <h3><a href="/projectdetail3">Diploma Authentication and Recognition System</a></h3>
-                                    <a href="/projectdetail3" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
+<h4><a href="/contact">Tech App</a></h4>
+                                    <h3><a href="/contact">Diploma Authentication and Recognition System</a></h3>
+                                    <a href="/contact" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
                                 </div>
                             </div>
                         </div>
