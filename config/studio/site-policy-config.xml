@@ -34,15 +34,12 @@
       </permitted>
    </statement>
    <statement>
-      <target-path-pattern>/.*</target-path-pattern>
-      <permitted>
-         <mime-types>*/*</mime-types>
-      </permitted>
-      <denied>
-         <mime-types>image/svg+xml</mime-types>
-         <mime-type>image/jpeg</mime-type>
-            <mime-type>image/png</mime-type>
-            <mime-type>image/gif</mime-type>
-      </denied>
-   </statement>
+   <target-path-pattern>/.*</target-path-pattern>
+   <permitted>
+      <mime-types>image/jpeg</mime-types>
+      <mime-types>image/png</mime-types>
+      <mime-types>image/gif</mime-types>
+      <mime-types>image/svg+xml</mime-types>
+   </permitted>
+</statement>
 </site-policy>
