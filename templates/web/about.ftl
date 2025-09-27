@@ -243,18 +243,6 @@
                         <div class="swiper-slide">
                             <div class="project-item">
                                 <div class="project-thumb">
-                                    <a href="/projectdetail5"><img src="/static-assets/images/viettelinsurance.jpg" alt="img"></a>
-                                </div>
-                                <div class="project-content">
-                                    <h4><a href="/projectdetail5">Tech App</a></h4>
-                                    <h3><a href="/projectdetail5">Insurance Platform</a></h3>
-                                    <a href="/projectdetail5" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="swiper-slide">
-                            <div class="project-item">
-                                <div class="project-thumb">
                                     <a href="/category"><img src="/static-assets/images/g-monitor.jpg" alt="img"></a>
                                 </div>
                                 <div class="project-content">
