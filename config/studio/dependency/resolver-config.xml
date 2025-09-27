@@ -323,5 +323,5 @@
             </dependency-types>
         </item-type>
     </item-types>
-    <version>4.0.1.1</version>
+    <version>5.0-t</version>
 </dependency-resolver>
