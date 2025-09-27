@@ -195,12 +195,12 @@
                         <div class="swiper-slide">
                             <div class="project-item">
                                 <div class="project-thumb">
-                                    <a href="/projectdetail1"><img src="/static-assets/images/skycare.jpg" alt="img"></a>
+                                    <a href="/about"><img src="/static-assets/images/skycare.jpg" alt="img"></a>
                                 </div>
                                 <div class="project-content">
-                                    <h4><a href="/projectdetail1">Tech App</a></h4>
-                                    <h3><a href="/projectdetail1">VietJet SkyCare</a></h3>
-                                    <a href="/projectdetail1" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
+                                    <h4><a href="/about">Tech App</a></h4>
+                                    <h3><a href="/about">VietJet SkyCare</a></h3>
+                                    <a href="/about" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
                                 </div>
                             </div>
                         </div>
