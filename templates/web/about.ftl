@@ -231,12 +231,12 @@
                         <div class="swiper-slide">
                             <div class="project-item">
                                 <div class="project-thumb">
-                                    <a href="/projectdetail4"><img src="/static-assets/images/mavin1.jpg" alt="img"></a>
+                                    <a href="/post"><img src="/static-assets/images/mavin1.jpg" alt="img"></a>
                                 </div>
                                 <div class="project-content">
-                                    <h4><a href="/projectdetail4">Tech App</a></h4>
-                                    <h3><a href="/projectdetail4">Porker & Sow Management</a></h3>
-                                    <a href="/projectdetail4" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
+                                    <h4><a href="/post">Tech App</a></h4>
+                                    <h3><a href="/post">Porker & Sow Management</a></h3>
+                                    <a href="/post" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
                                 </div>
                             </div>
                         </div>
