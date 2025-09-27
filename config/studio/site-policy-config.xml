@@ -33,13 +33,12 @@
          </path>
       </permitted>
    </statement>
-   <statement>
-   <target-path-pattern>/.*</target-path-pattern>
-   <permitted>
-      <mime-types>image/jpeg</mime-types>
-      <mime-types>image/png</mime-types>
-      <mime-types>image/gif</mime-types>
-      <mime-types>image/svg+xml</mime-types>
-   </permitted>
-</statement>
+   <statement> 
+   <target-path-pattern>/.*</target-path-pattern> 
+   <permitted> 
+   <mime-types>*/*</mime-types> 
+   </permitted> <denied> 
+   <mime-types>image/svg+xml</mime-types> 
+   </denied> 
+   </statement>
 </site-policy>
