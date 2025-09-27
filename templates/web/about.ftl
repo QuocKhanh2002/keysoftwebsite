@@ -207,12 +207,12 @@
                         <div class="swiper-slide">
                             <div class="project-item">
                                 <div class="project-thumb">
-                                    <a href="/projectdetail2"><img src="/static-assets/images/paylater.jpg" alt="img"></a>
+                                    <a href="/category"><img src="/static-assets/images/paylater.jpg" alt="img"></a>
                                 </div>
                                 <div class="project-content">
-                                    <h4><a href="/projectdetail2">Tech App</a></h4>
-                                    <h3><a href="/projectdetail2">Pay Later</a></h3>
-                                    <a href="/projectdetail2" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
+                                    <h4><a href="/category">Tech App</a></h4>
+                                    <h3><a href="/category">Pay Later</a></h3>
+                                    <a href="/category" class="read-more"><i class="las la-long-arrow-alt-right"></i></a>
                                 </div>
                             </div>
                         </div>
