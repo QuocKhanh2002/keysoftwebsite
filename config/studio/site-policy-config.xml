@@ -40,6 +40,9 @@
       </permitted>
       <denied>
          <mime-types>image/svg+xml</mime-types>
+         <mime-type>image/jpeg</mime-type>
+            <mime-type>image/png</mime-type>
+            <mime-type>image/gif</mime-type>
       </denied>
    </statement>
 </site-policy>
